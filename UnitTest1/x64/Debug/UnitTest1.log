@@ -1,0 +1,6 @@
+﻿  UnitTest1.cpp
+C:\Users\mihag\source\repos\pr5.2\pr5.2\pr5.2.cpp(12,29): warning C4101: 'a': unreferenced local variable
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library C:\Users\mihag\source\repos\pr5.2\x64\Debug\UnitTest1.lib and object C:\Users\mihag\source\repos\pr5.2\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> C:\Users\mihag\source\repos\pr5.2\x64\Debug\UnitTest1.dll
